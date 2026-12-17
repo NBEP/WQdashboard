@@ -18,6 +18,8 @@ Watch, and the Blackstone River Coalition. WQdashboard is designed to
 help water quality organizations share their data as a standalone or
 embedded website.
 
+[View Demo](https://nbep-wqd-demo.share.connect.posit.cloud/)
+
 ## Using WQdashboard
 
 For those with a GitHub account, select “Use this template” to create a
